@@ -1,6 +1,6 @@
 <!-- Cabeçalho -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6c3fc4,100:bd93f9&height=200&section=header&text=Andr%C3%A9%20Specht&fontSize=56&fontColor=f8f8f2&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Galvitech&descAlignY=58&descSize=18&animation=fadeIn" alt="André Specht" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6c3fc4,100:bd93f9&height=200&section=header&text=Andr%C3%A9%20Specht&fontSize=56&fontColor=f8f8f2&fontAlignY=36&desc=S%C3%B3cio-fundador%20da%20Galvitech%20%C2%B7%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="André Specht" width="100%"/>
 </p>
 
 <p align="center">
@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://galvi.tech"><img src="https://img.shields.io/badge/S%C3%B3cio--fundador-Galvitech-ff79c6?style=flat-square&logo=rocket&logoColor=white" alt="Sócio-fundador da Galvitech"/></a>
   <img src="https://img.shields.io/badge/Jaragu%C3%A1%20do%20Sul-SC-bd93f9?style=flat-square&logo=googlemaps&logoColor=white" alt="Jaraguá do Sul, SC"/>
   <img src="https://img.shields.io/badge/Eng.%20de%20Software-Cat%C3%B3lica%20SC-6c3fc4?style=flat-square&logo=bookstack&logoColor=white" alt="Engenharia de Software"/>
   <a href="https://galvi.tech"><img src="https://img.shields.io/badge/galvi.tech-282a36?style=flat-square&logo=firefoxbrowser&logoColor=bd93f9" alt="galvi.tech"/></a>
@@ -24,6 +25,7 @@
 const andre = {
   nome:      "André Gustavo Specht",
   local:     "Jaraguá do Sul, SC 🇧🇷",
+  cargo:     "Sócio-fundador da Galvitech",
   empresa:   "Galvitech: software sob medida",
   formacao:  "Engenharia de Software · Católica SC",
   foco:      ["ERPs e CRMs", "BI", "e-commerce", "rastreamento em tempo real", "IA aplicada"],
@@ -46,7 +48,7 @@ const andre = {
   <sub><b>Software com qualidade e paixão</b> · Desenvolvimento sob medida: web, mobile e mais</sub>
 </p>
 
-Na **[Galvitech](https://galvi.tech)** eu desenvolvo sistemas sob medida para empresas da região: ERPs, CRMs, painéis de BI, e-commerce, automações e integrações.
+Sou **sócio-fundador** da **[Galvitech](https://galvi.tech)**, onde desenvolvemos sistemas sob medida para empresas da região: ERPs, CRMs, painéis de BI, e-commerce, automações e integrações.
 
 <table>
   <tr>

@@ -103,31 +103,16 @@ Recebe os dados brutos de uma peça e devolve o anúncio pronto: título SEO, de
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🦇 <a href="https://github.com/AndreeSpecht/Clean">Clean</a></h4>
-      Editor de código leve e aconchegante com tema dark "vampiro": Monaco, terminal integrado, LSP e format-on-save.<br/><br/>
-      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
       <h4>🪐 TerraSpace</h4>
       Sandbox 2D de exploração, mineração e construção: iluminação dinâmica, água simulada, ecologia e combate. Mais de 100 testes automatizados.<br/><br/>
       <img src="https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white"/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>🫀 <a href="https://github.com/AndreeSpecht/arvore-decisao-doenca-cardiaca">Árvore de Decisão: doença cardíaca</a></h4>
       Classificação com árvore de decisão: explicação do algoritmo, validação cruzada e interpretação das regras.<br/><br/>
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔐 <a href="https://github.com/AndreeSpecht/React-KeyCloak-App-Authentication">React + Keycloak</a></h4>
-      Gestão de clientes full stack com autenticação e autorização centralizadas no Keycloak, protegendo API e front.<br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white"/>
     </td>
   </tr>
 </table>

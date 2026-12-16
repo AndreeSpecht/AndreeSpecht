@@ -17,6 +17,10 @@
   <img src="https://komarev.com/ghpvc/?username=AndreeSpecht&style=flat-square&color=bd93f9&label=visitas" alt="visitas"/>
 </p>
 
+<p align="center">
+  🌐 <a href="https://galvi.tech"><b>galvi.tech</b></a>: software sob medida para a sua empresa
+</p>
+
 ---
 
 ## 🧛 Sobre mim
@@ -46,6 +50,8 @@ const andre = {
   </a>
   <br/>
   <sub><b>Software com qualidade e paixão</b> · Desenvolvimento sob medida: web, mobile e mais</sub>
+  <br/><br/>
+  👉 <a href="https://galvi.tech"><b>Acesse o site: galvi.tech</b></a>
 </p>
 
 Sou **sócio-fundador** da **[Galvitech](https://galvi.tech)**, onde desenvolvemos sistemas sob medida para empresas da região: ERPs, CRMs, painéis de BI, e-commerce, automações e integrações.
